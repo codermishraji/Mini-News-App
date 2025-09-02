@@ -14,8 +14,8 @@ const HeadlineMarqueeLoader = () => {
               background-color: #ffffff;
               border-radius: 1rem;
               box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-              width: 90%;
-              max-width: 400px;
+              width: 100%;
+              max-width: 1450px;
           }
 
           .loader-title {
@@ -26,14 +26,13 @@ const HeadlineMarqueeLoader = () => {
               text-align: center;
           }
           .marquee-loader {
-              width: 100%;
+              width: 30%;
               overflow: hidden;
               white-space: nowrap;
               box-sizing: border-box;
               font-size: 1.25rem;
               font-weight: 600;
               color: #ef4444; /* Red for news */
-              border: 2px solid #ef4444;
               border-radius: 0.5rem;
               padding: 0.5rem 0;
           }
